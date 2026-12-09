@@ -14,3 +14,20 @@ interface Product {
     price: number;
     description: string;
 }
+
+// a) тільки title і price
+type ProductPreview = Pick<Product, "title" | "price">;
+
+// b) усі ключі, крім description
+type ProductWithoutDescription = Omit<Product, "description">;
+
+const preview: ProductPreview = {
+    title: "Телефон",
+    price: 1000
+};
+
+const productWithoutDescription: ProductWithoutDescription = {
+    id: 1,
+    title: "Телефон",
+    price: 1000
+};

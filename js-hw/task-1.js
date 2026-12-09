@@ -5,5 +5,12 @@
 */
 
 const person = {
-    
+    name: "Пірожак Олександр",
+    age: 20,
+    address: {
+        city: "Львів",
+        street: "Головацького"
+    }
 };
+
+console.log(person);
